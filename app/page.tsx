@@ -5,7 +5,7 @@ export default function Home() {
     <main className={styles.main}>
       {/* Header */}
       <header className={styles.header}>
-        <div className={styles.logo}>HANDLED</div>
+        <div className={styles.logo}>HANDLED.</div>
       </header>
 
       {/* Hero Section */}
@@ -20,9 +20,8 @@ export default function Home() {
           </p>
           <div className={styles.cta}>
             <a
-              href="https://apps.apple.com/app/handled/id6739240923"
+              href="https://apps.apple.com/us/app/handled/id6763079395"
               target="_blank"
-              rel="noopener noreferrer"
               className={styles.ctaButton}
             >
               <svg className={styles.appStoreIcon} viewBox="0 0 24 24" fill="currentColor">
